@@ -1,0 +1,154 @@
+{
+  "id": "my-shared-compendia-daggerheart",
+  "title": "My Shared Compendia Daggerheart",
+  "description": "Creates default set of compendia that are shared across Foundry VTT worlds hosted on the same server.",
+  "authors": [
+    {
+      "name": "Michael Baglio"
+    }
+  ],
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "10",
+    "verified": "13.350"
+  },
+  "packs": [
+    {
+      "name": "actors",
+      "system": "daggerheart",
+      "label": "Actors (shared)",
+      "path": "./packs/actors.db",
+      "module": "my-shared-compendia-daggerheart",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "adversaries",
+      "system": "daggerheart",
+      "label": "Adversaries (shared)",
+      "path": "./packs/adversaries.db",
+      "module": "my-shared-compendia-daggerheart",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "items",
+      "system": "daggerheart",
+      "label": "Items (shared)",
+      "path": "./packs/items.db",
+      "module": "my-shared-compendia-daggerheart",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "characteroptions",
+      "system": "daggerheart",
+      "label": "Character Options (shared)",
+      "path": "./packs/characteroptions.db",
+      "module": "my-shared-compendia-daggerheart",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "environments",
+      "system": "daggerheart",
+      "label": "Environments (shared)",
+      "path": "./packs/environments.db",
+      "module": "my-shared-compendia-daggerheart",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "scenes",
+      "system": "daggerheart",
+      "label": "Scenes (shared)",
+      "path": "./packs/scenes.db",
+      "module": "my-shared-compendia-daggerheart",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "journalentries",
+      "system": "daggerheart",
+      "label": "Journal Entries (shared)",
+      "path": "./packs/journalentry.db",
+      "module": "my-shared-compendia-daggerheart",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "macros",
+      "system": "daggerheart",
+      "label": "Macros (shared)",
+      "path": "./packs/macro.db",
+      "module": "my-shared-compendia-daggerheart",
+      "type": "Macro",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "rolltables",
+      "system": "daggerheart",
+      "label": "Roll Tables (shared)",
+      "path": "./packs/rolltables.db",
+      "module": "my-shared-compendia-daggerheart",
+      "type": "RollTable",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "My Shared Compendia Daggerheart",
+      "sorting": "m",
+      "packs": [
+        "actors",
+        "adversaries",
+        "items",
+        "characteroptions",
+        "environments",
+        "scenes",
+        "journalentries",
+        "macros",
+        "rolltables"
+      ]
+    }
+  ],
+  "download": "https://github.com/jesuisfrog/my-shared-compendia-daggerheart/releases/download/v1.0.0/module.zip",
+  "manifest": "https://github.com/jesuisfrog/my-shared-compendia-daggerheart/releases/download/v1.0.0/module.json",
+  "url": "https://github.com/jesuisfrog/my-shared-compendia-daggerheart"
+}
